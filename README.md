@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+>
+> Archived: Dune uses machine-learning(TF-IDF) which does not generalize well with a variety of user queries.
+> It restricts the user to mention certain terms for it to be effective. 
+> Another limitation is that its tied to this project only and supporting one language(English).
+>
+> There exist several better alternatives like: [alibaba / page-agent](https://github.com/alibaba/page-agent) which uses
+> natural language to drive web interfaces(its great and works better)
+
+
 <div align=center>
 
 # dune
